@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CORSConfiguration>
+  <CORSRule>
+    <!-- Replace with the exact HTTPS website origin. No trailing slash. -->
+    <AllowedOrigin>https://tingxu.example.com</AllowedOrigin>
+    <AllowedMethod>PUT</AllowedMethod>
+    <AllowedMethod>GET</AllowedMethod>
+    <AllowedMethod>HEAD</AllowedMethod>
+    <AllowedHeader>Content-Type</AllowedHeader>
+    <AllowedHeader>x-oss-forbid-overwrite</AllowedHeader>
+    <AllowedHeader>Range</AllowedHeader>
+    <ExposedHeader>ETag</ExposedHeader>
+    <ExposedHeader>Content-Length</ExposedHeader>
+    <ExposedHeader>Content-Range</ExposedHeader>
+    <ExposedHeader>Accept-Ranges</ExposedHeader>
+    <MaxAgeSeconds>600</MaxAgeSeconds>
+  </CORSRule>
+</CORSConfiguration>

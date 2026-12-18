@@ -1,0 +1,5 @@
+ARG NGINX_IMAGE=nginx:1.28-alpine
+FROM ${NGINX_IMAGE}
+COPY dist/ /usr/share/nginx/html/
+COPY deploy/nginx.conf.template /etc/nginx/templates/default.conf.template
+EXPOSE 80 443

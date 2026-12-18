@@ -1,0 +1,15 @@
+oTranscribe
+Help
+ English
+oTranscribe
+
+A free web app to take the pain out of transcribing recorded interviews.
+
+Start transcribing
+No more switching between Quicktime and Word.Pause, rewind and fast-forward without taking your hands off the keyboard.Interactive timestamps to navigate through your transcript with.Automatically saved to your browser's storage every second.Private - your audio file and transcript never leave your computer.Export to Markdown, plain text and Google Docs.Video file support with integrated player.Open source under the MIT license.
+
+As featured on
+
+Follow @oTranscribe Created by Elliot Bentley. A project of the MuckRock Foundation.
+
+Privacy policy

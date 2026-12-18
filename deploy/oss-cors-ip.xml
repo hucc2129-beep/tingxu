@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CORSConfiguration>
+  <CORSRule>
+    <!-- Replace the IP if the ECS public IP changes. Origins have no trailing slash. -->
+    <AllowedOrigin>http://121.43.139.62</AllowedOrigin>
+    <AllowedOrigin>http://127.0.0.1:5173</AllowedOrigin>
+    <AllowedOrigin>http://localhost:5173</AllowedOrigin>
+    <AllowedOrigin>http://127.0.0.1:8080</AllowedOrigin>
+    <AllowedOrigin>http://localhost:8080</AllowedOrigin>
+    <AllowedMethod>PUT</AllowedMethod>
+    <AllowedMethod>GET</AllowedMethod>
+    <AllowedMethod>HEAD</AllowedMethod>
+    <AllowedHeader>Content-Type</AllowedHeader>
+    <AllowedHeader>x-oss-forbid-overwrite</AllowedHeader>
+    <AllowedHeader>Range</AllowedHeader>
+    <ExposedHeader>ETag</ExposedHeader>
+    <ExposedHeader>Content-Length</ExposedHeader>
+    <ExposedHeader>Content-Range</ExposedHeader>
+    <ExposedHeader>Accept-Ranges</ExposedHeader>
+    <MaxAgeSeconds>600</MaxAgeSeconds>
+  </CORSRule>
+</CORSConfiguration>

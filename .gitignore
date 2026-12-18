@@ -1,0 +1,23 @@
+# Local credentials; keep the configuration template tracked.
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.venv/
+.tools/
+.models/
+.test-data/
+backend/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-cache-files-*/
+test-results/
+playwright-report/
+screenshots/
+deploy/certs/
+*.tsbuildinfo
+data/
+release/
+backups/

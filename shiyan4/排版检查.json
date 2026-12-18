@@ -1,0 +1,128 @@
+[
+  {
+    "page": 1,
+    "title": "集美大学《人机交互与设计心理学》课程实验报告",
+    "contentBottom": 812.921875,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 2,
+    "title": "一、总述",
+    "contentBottom": 812.875,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 3,
+    "title": "二、竞品交互原型",
+    "contentBottom": 914.140625,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 4,
+    "title": "2.2 竞品真实界面：介绍与导入",
+    "contentBottom": 849.4375,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 5,
+    "title": "2.3 竞品真实界面：听写与历史恢复",
+    "contentBottom": 795.625,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 6,
+    "title": "2.4 导出界面与竞品对比结论",
+    "contentBottom": 807.390625,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 7,
+    "title": "三、系统高保真原型设计",
+    "contentBottom": 953.078125,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 8,
+    "title": "3.2 工作台与实时转写",
+    "contentBottom": 819.859375,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 9,
+    "title": "3.3 上传音频与设置反馈",
+    "contentBottom": 773.640625,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 10,
+    "title": "3.4 登录、注册与历史记录",
+    "contentBottom": 837.765625,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 11,
+    "title": "3.5 结果页与内容速览",
+    "contentBottom": 738.640625,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 12,
+    "title": "3.6 回听、校对、保存与导出",
+    "contentBottom": 825,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 13,
+    "title": "3.7 双语示例、移动端与能力边界",
+    "contentBottom": 822.015625,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 14,
+    "title": "3.8 完整核心任务流程与异常处理",
+    "contentBottom": 757.3125,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 15,
+    "title": "3.9 AI 辅助设计与 Prompt 筛选",
+    "contentBottom": 787.984375,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 16,
+    "title": "3.10 交互检查与设计评价",
+    "contentBottom": 738.890625,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 17,
+    "title": "四、实验总结",
+    "contentBottom": 819.125,
+    "footerTop": 1061.234375,
+    "overflow": false
+  },
+  {
+    "page": 18,
+    "title": "附录：交付文件、演示路线与资料来源",
+    "contentBottom": 881.125,
+    "footerTop": 1061.234375,
+    "overflow": false
+  }
+]

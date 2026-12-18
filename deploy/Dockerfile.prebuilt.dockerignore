@@ -1,0 +1,7 @@
+# Keep the prebuilt image context small; this overrides the root .dockerignore.
+**
+!dist/
+!dist/**
+!deploy/
+!deploy/nginx.conf.template
+!deploy/Dockerfile.prebuilt

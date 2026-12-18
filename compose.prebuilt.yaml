@@ -1,0 +1,8 @@
+# Use only after npm run build or when deploying a release archive with dist/.
+services:
+  web:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.prebuilt
+      args:
+        NGINX_IMAGE: ${NGINX_IMAGE:-nginx:1.28-alpine}

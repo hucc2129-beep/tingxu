@@ -1,0 +1,35 @@
+[
+  {
+    "check": "实际结果页章节定位（本地音频与数据）",
+    "passed": true
+  },
+  {
+    "check": "实际页面速览显示与隐藏",
+    "passed": true
+  },
+  {
+    "check": "oTranscribe_中保真原型.html 五个页面可访问",
+    "passed": true
+  },
+  {
+    "check": "竞品原型：介绍→导入→听写→备份恢复→导出",
+    "passed": true
+  },
+  {
+    "check": "听序_中保真原型.html 五个页面可访问",
+    "passed": true
+  },
+  {
+    "check": "听序原型：上传→结果→校对→保存→导出→历史",
+    "passed": true
+  },
+  {
+    "check": "听序原型 390px 宽度无横向溢出",
+    "passed": true
+  },
+  {
+    "check": "本地演示页面运行时异常",
+    "passed": true,
+    "errors": []
+  }
+]

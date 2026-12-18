@@ -1,0 +1,38 @@
+# Standalone HTTP deployment for a course/demo using the server's public IPv4.
+# Run: docker compose -f compose.ip.yaml up -d --build
+services:
+  backend:
+    extends:
+      file: compose.yaml
+      service: backend
+    environment:
+      APP_ENV: ip-demo
+      PUBLIC_ORIGIN: http://${SERVER_IP:?Set SERVER_IP in .env}
+      COOKIE_SECURE: 'false'
+  web:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.prebuilt
+      args:
+        NGINX_IMAGE: ${NGINX_IMAGE:-nginx:1.28-alpine}
+    environment:
+      SITE_HOST: ${SERVER_IP:?Set SERVER_IP in .env}
+      OSS_BUCKET: ${OSS_BUCKET:-tingxu-audio-23312}
+      OSS_REGION: ${OSS_REGION:-cn-hangzhou}
+    ports:
+      - '80:80'
+    volumes:
+      - ./deploy/nginx.http.conf.template:/etc/nginx/templates/default.conf.template:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    mem_limit: 128m
+    cpus: 0.5
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: '3'
+volumes:
+  tingxu-data:
